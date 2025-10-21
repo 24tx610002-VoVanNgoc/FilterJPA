@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- Layout chính cho web -->
+    <mapping path="/*" name="web" decorator="web.jsp"/>
+
+    <!-- Layout riêng cho admin -->
+    <mapping path="/admin/*" name="admin" decorator="admin.jsp"/>
+
+    <!-- Loại trừ một số URL khỏi layout -->
+    <mapping path="/api*" exclude="true"/>
+    <mapping path="/login*" exclude="true"/>
+    <mapping path="/register*" exclude="true"/>
+    <mapping path="/logout*" exclude="true"/>
+    <mapping path="/auth/*" exclude="true"/>
+</sitemesh>
